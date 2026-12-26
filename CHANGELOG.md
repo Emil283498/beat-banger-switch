@@ -2,6 +2,10 @@
 
 All notable changes to the port tooling and documentation.
 
+## [1.1] (Beat Banger 26w52-4e0ff246+565) — 2026-12-26
+
+Updated port patches and exported `beat-banger.pck` for Beat Banger `26w52-4e0ff246+565` (`2026-12-24`).
+
 ## [Unreleased] — performance pass
 
 Video and menu stutter on the console.
