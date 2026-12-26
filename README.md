@@ -157,3 +157,5 @@ Windows + Godot 4.7.2 + WSL1/devkitPro to build; ffmpeg to convert mod videos.
 
 **Disclaimer:** for personal use only. Do not distribute the game, `.pck`,
 `data/` or `.nro` builds. Beat Banger is © bun fun. Repository code is MIT.
+
+https://github.com/Bizzerowasnotavailable/beatbanger-nx к моему проекту никак не относится!!! мой порт работает на godot а его на rust!!!
