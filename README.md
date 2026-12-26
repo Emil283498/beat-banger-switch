@@ -11,15 +11,15 @@
 
 > [!IMPORTANT]
 > **В репозитории только часть.** Здесь только инструменты и документация.
-> Beat Banger и её ресурсы принадлежат **bun fun**. Декомпилированный код,
-> папка `data/` **не распространяется, её надо достать из официальной версии**.
+> Beat Banger и её ресурсы принадлежат **bun fun**. 
+> Папка `data/` **не распространяется, её надо достать из официальной версии**.
 > Для сборки нужна легальная копия игры. Проект не связан с bun fun.
 
 ---
 
 ## Что это
 
-Порт запускается на **Mariko** (Switch V2 / Lite / OLED) под **Atmosphère**
+Порт запускается на **Mariko** (Switch V2 / Lite / OLED) (на switch v1 проект не тестировался) под **Atmosphère**
 в титульном режиме и доводит игру до играбельного состояния:
 
 - **сохранения** — надёжная запись на FAT/exFAT + резервные копии `game.sav.bak1..3`;
@@ -29,31 +29,6 @@
 - **HOME/сон** — игра ставится на паузу при потере фокуса.
 
 
-## Что в репозитории
-
-```
-beat-banger-switch/
-├─ README.md
-├─ LICENSE
-├─ NOTICE.md
-├─ CHANGELOG.md
-├─ docs/
-│  ├─ INSTALL.md          — установка на карту и первый запуск
-│  ├─ UPDATING.md         — как обновлять три слоя сборки
-│  ├─ TESTING.md          — проверка и диагностика вылетов
-│  ├─ BUILD.md            — сборка движка и экспорт PCK
-│  └─ PORTING-NOTES.md    — полная карта порт-правок (handoff)
-├─ scripts/
-│  ├─ exportar-pck.ps1         — импорт + экспорт + проверка .pck
-│  ├─ converter-videos-mods.ps1 — .webm → .ogv для модов (720p/30)
-│  ├─ otimizar-videos-switch.ps1 — видео игры → 720p/30 (с бэкапом)
-│  └─ wsl/
-│     ├─ build-godot.sh       — сборка движка (scons)
-│     ├─ finalizar.sh         — упаковка .nro
-│     ├─ empacotar-nativo.sh  — nacptool + elf2nro
-│     └─ verificar-nro.sh     — проверка .nro
-└─ .github/ISSUE_TEMPLATE/
-```
 
 ## Требования
 
@@ -61,9 +36,8 @@ beat-banger-switch/
 - Mariko: Switch V2, Lite или OLED (Erista не тестировался);
 - Atmosphère + hbmenu;
 - microSD, желательно **exFAT** (FAT32 ограничен файлами до 4 ГБ);
-- ~1.3 ГБ свободного места (`.nro` + `.pck` + `data/`).
+- ~1.3 ГБ свободного места (`data/`).
 
-**ПК для сборки**
 
 ## Быстрый старт
 
@@ -118,14 +92,13 @@ powershell -ExecutionPolicy Bypass -File .\scripts\otimizar-videos-switch.ps1
 - Steam, Discord, Workshop, облако — заглушки;
 - игрушки / Intiface (WebSocket) не работают — движок без WebSocket;
 - `OS.shell_open` не работает (кнопки «открыть папку/сайт» молчат);
-- ffmpeg на консоли нет — видео конвертируется только на ПК.
 
 ## Благодарности
 
 - [Godot Engine](https://godotengine.org/) — MIT;
 - [`calosguilherme/godot-switch-nro`](https://github.com/calosguilherme/godot-switch-nro) — база порта;
 - [devkitPro](https://devkitpro.org/) (devkitA64, libnx, switch-mesa);
-- Open code (помощник по разработке)
+- Antigravity (помощник по разработке)
 - **bun fun** — за саму игру Beat Banger.
 
 ## Лицензия
