@@ -103,29 +103,6 @@ powershell -ExecutionPolicy Bypass -File .\scripts\otimizar-videos-switch.ps1
 
 ---
 
-# English (short)
-
-An unofficial **Beat Banger** homebrew port for Nintendo Switch, built with
-Godot 4.7.2 (OpenGL) from
-[`calosguilherme/godot-switch-nro`](https://github.com/calosguilherme/godot-switch-nro).
-
-> [!WARNING]
-> **No game content is included.** Beat Banger and its assets are © bun fun.
-> This repository contains only original tooling and documentation. You must
-> own a legal copy of the game. Not affiliated with or endorsed by bun fun.
-
-**Features:** working saves (`game.sav` + `.bak1..3`), mod browser/downloads,
-HTTPS online features, Theora video, HOME/sleep pause.
-
-**Requirements:** Mariko console (V2/Lite/OLED; V1/Erista untested), Atmosphère, hbmenu, FAT32 (recommended) or exFAT SD;
-Windows + Godot 4.7.2 + devkitPro to build; ffmpeg to convert mod videos.
-
-**Docs:** [install](docs/INSTALL.md) · [updating](docs/UPDATING.md) ·
-[testing](docs/TESTING.md) · [build](docs/BUILD.md) ·
-[porting notes](docs/PORTING-NOTES.md).
-
-**Disclaimer:** for personal use only. Do not distribute the game or `data/`
-from the official release. Beat Banger is © bun fun. Repository code is MIT.
 
 > [!NOTE]
 > Проект [`Bizzerowasnotavailable/beatbanger-nx`](https://github.com/Bizzerowasnotavailable/beatbanger-nx)
