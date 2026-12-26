@@ -87,11 +87,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\otimizar-videos-switch.ps1
 
 ## Ограничения
 
-- разрешение фиксировано 1280×720 (система растягивает в доке);
-- пока что нет ввода текста (экранная клавиатура Switch не подключена);-
-- Steam, Discord, Workshop, облако — заглушки;
 - игрушки / Intiface (WebSocket) не работают — движок без WebSocket;
-- `OS.shell_open` не работает (кнопки «открыть папку/сайт» молчат);
 
 ## Благодарности
 
