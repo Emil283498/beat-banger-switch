@@ -19,7 +19,7 @@
 
 ## Что это
 
-Порт запускается на **Mariko** (Switch V2 / Lite / OLED) (на switch v1 проект не тестировался) под **Atmosphère**
+Порт запускается на **Mariko** (Switch V2 / Lite / OLED; на Switch V1 / Erista не тестировался) под **Atmosphère**
 в титульном режиме и доводит игру до играбельного состояния:
 
 - **сохранения** — надёжная запись на FAT/exFAT + резервные копии `game.sav.bak1..3`;
@@ -35,14 +35,14 @@
 **Консоль**
 - Mariko: Switch V2, Lite или OLED (Erista не тестировался);
 - Atmosphère + hbmenu;
-- microSD, желательно **exFAT** (FAT32 ограничен файлами до 4 ГБ);
-- ~1.3 ГБ свободного места (`data/`).
-
+- microSD **FAT32** (рекомендуется для Switch; все файлы порта меньше 4 ГБ, exFAT тоже поддерживается);
+- ~1.3 ГБ свободного места (`data/` + `.pck` + `.nro`).
 
 ## Быстрый старт
 
-скачайте официальную версию beat banger (из неё понадобится папка data)
-далее эту папку нужно поместить по пути SD:\switch\beat-banger\
+1. Скачайте официальную версию **Beat Banger** (из неё понадобится папка `data/`).
+2. Скопируйте папку `data/` на карту памяти по пути `SD:\switch\beat-banger\data\`.
+3. Поместите `beat-banger.nro` и `beat-banger.pck` в `SD:\switch\beat-banger\`.
 
 ## Сохранения, моды, онлайн
 
@@ -98,7 +98,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\otimizar-videos-switch.ps1
 - [Godot Engine](https://godotengine.org/) — MIT;
 - [`calosguilherme/godot-switch-nro`](https://github.com/calosguilherme/godot-switch-nro) — база порта;
 - [devkitPro](https://devkitpro.org/) (devkitA64, libnx, switch-mesa);
-- Antigravity (помощник по разработке)
+- **Antigravity** — помощь с разработкой и обновлением порта;
 - **bun fun** — за саму игру Beat Banger.
 
 ## Лицензия
@@ -121,14 +121,17 @@ Godot 4.7.2 (OpenGL) from
 **Features:** working saves (`game.sav` + `.bak1..3`), mod browser/downloads,
 HTTPS online features, Theora video, HOME/sleep pause.
 
-**Requirements:** Mariko console (V2/Lite/OLED), Atmosphère, hbmenu, exFAT SD;
-Windows + Godot 4.7.2 + WSL1/devkitPro to build; ffmpeg to convert mod videos.
+**Requirements:** Mariko console (V2/Lite/OLED; V1/Erista untested), Atmosphère, hbmenu, FAT32 (recommended) or exFAT SD;
+Windows + Godot 4.7.2 + devkitPro to build; ffmpeg to convert mod videos.
 
 **Docs:** [install](docs/INSTALL.md) · [updating](docs/UPDATING.md) ·
 [testing](docs/TESTING.md) · [build](docs/BUILD.md) ·
 [porting notes](docs/PORTING-NOTES.md).
 
-**Disclaimer:** for personal use only. Do not distribute the game, `.pck`,
-`data/` or `.nro` builds. Beat Banger is © bun fun. Repository code is MIT.
+**Disclaimer:** for personal use only. Do not distribute the game or `data/`
+from the official release. Beat Banger is © bun fun. Repository code is MIT.
 
-https://github.com/Bizzerowasnotavailable/beatbanger-nx к моему проекту никак не относится!!! мой порт работает на godot а его на rust!!!
+> [!NOTE]
+> Проект [`Bizzerowasnotavailable/beatbanger-nx`](https://github.com/Bizzerowasnotavailable/beatbanger-nx)
+> к этому репозиторию никак не относится: наш порт работает на движке **Godot 4.7.2**,
+> а указанный проект написан с нуля на C/Rust.
